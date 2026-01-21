@@ -1,0 +1,27 @@
+In Termux, creating a hidden file is simple — in Linux-based systems (which Termux uses), any file whose name starts with a dot (.) is considered hidden.
+
+Here’s how you can do it:
+
+Command to create a hidden file:
+
+Bash
+
+Copy code
+touch .myhiddenfile.txt
+This creates an empty hidden file named .myhiddenfile.txt in the current directory.
+
+If you want to create and edit it immediately:
+
+Bash
+
+Copy code
+nano .myhiddenfile.txt
+This opens the file in the nano text editor so you can add content.
+
+To verify it exists (including hidden files):
+
+Bash
+
+Copy code
+ls -a
+The -a flag lists all files, including hidden ones.

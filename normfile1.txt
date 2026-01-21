@@ -1,0 +1,13 @@
+
+
+CREATE-FILES_
+In Termux (which is a Linux terminal emulator for Android), you can create files using standard Linux commands.
+Here are the most common ways:
+
+1. Using touch
+Bash
+
+Copy code
+touch filename.txt
+Creates an empty file named filename.txt.
+If the file already exists, it updates its last modified timestamp.

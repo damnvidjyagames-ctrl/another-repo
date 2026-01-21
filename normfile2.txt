@@ -1,0 +1,11 @@
+2. Using echo
+Bash
+
+Copy code
+echo "Hello Termux" > file.txt
+Creates file.txt with the text "Hello Termux".
+> overwrites the file, while >> appends to it:
+Bash
+
+Copy code
+echo "More text" >> file.txt

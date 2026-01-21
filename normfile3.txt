@@ -1,0 +1,50 @@
+3. Using cat
+Bash
+
+Copy code
+cat > file.txt
+Type your content, then press CTRL + D to save and exit.
+4. Using nano (if installed)
+Bash
+
+Copy code
+pkg install nano
+nano file.txt
+Opens a text editor inside Termux.
+After editing, press CTRL + O to save, Enter to confirm, and CTRL + X to exit ^T^Z
+
+✅ Tip: You can check if the file was created with:
+
+Bash
+
+Copy code
+ls -l
+If you want, I can give you a one-line Termux command that creates a file and writes multiple lines into it instantly.
+Do you want me to prepare that?
+
+
+SECTION_
+SECTION_
+
+Here’s a one-line Termux command that will create a file and write multiple lines into it instantly:
+
+Bash
+
+Copy code
+cat <<EOF > myfile.txt
+This is line 1
+This is line 2
+This is line 3
+EOF
+How it works:
+cat <<EOF starts a here-document where everything until EOF is written into the file.
+> myfile.txt creates (or overwrites) the file.
+You can replace myfile.txt with any filename you want.
+You can replace the lines with your own content.
+EOF marks the end of the input.
+✅ Check the file content:
+
+Bash
+
+Copy code
+cat myfile.txt
